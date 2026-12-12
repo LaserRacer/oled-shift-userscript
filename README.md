@@ -1,4 +1,4 @@
-# video-oled-shift
+# oled-shift-userscript
 
 A userscript that shifts videos around on Youtube and Nebula to reduce the risk of pillarbox or letterbox burn-in on OLED displays.
 
