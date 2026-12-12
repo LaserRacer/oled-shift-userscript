@@ -42,7 +42,7 @@ const EXTRA_SELECTORS = ['[data-subtitles-container]']; // non-YouTube sites: ex
 | `RANGE`                  | `100`   | Maximum distance from center in pixels, never goes off-screen if the range is too big. `0` changes direction at the screen edge instead. |
 | `INTERVAL`               | `30`    | Seconds between 1-pixel steps. `0` disables dynamic shifting and only picks a new random offset at the start of every video. |
 | `START_CENTERED`         | `false` | Start every video at the center instead of a random offset. Don't combine with `INTERVAL = 0`, since nothing would ever move. |
-| `START_RANDOM_DIRECTION` | `false` | Don't shift towards the center first, pick a random direction instead, even if it's near the edge of the range. The video might stick around on one side for a long time if `RANGE` or `INTERVAL` is too high. Always random if `START_CENTERED` is `true`. |
+| `START_RANDOM_DIRECTION` | `false` | Pick a random starting direction instead of always starting with shifting towards the center. `yes` might wear oled pixels slightly more evenly over a long time. `no` is less annoying to use because it avoids spending too much time near one side. Always random if `START_CENTERED` is `true`. |
 | `EXTRA_SELECTORS`        | Nebula subtitles | CSS selectors for extra elements that should move with the video on sites other than YouTube, such as subtitles the site draws itself. |
 
 One full sweep of the range takes `2 x RANGE x INTERVAL` seconds. With the defaults that is 100 minutes, but OLED wear should average out across multiple videos anyways.
