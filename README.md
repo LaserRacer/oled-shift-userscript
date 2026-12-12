@@ -8,6 +8,8 @@ When watching 16:9 videos on a "21:9" ultrawide monitor, 21:9 on a 16:9, or 4:3 
 
 Supported sites: **YouTube** and **Nebula**. Other sites can be added, see [Adding other sites](#adding-other-sites).
 
+There's also [mpv-oled-shift](https://github.com/LaserRacer/mpv-oled-shift) for pixel shifting videos in [mpv](https://mpv.io/)
+
 ## Features
 
 - Shifts horizontally (pillarbox) or vertically (letterbox).
